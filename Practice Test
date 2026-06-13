@@ -1,0 +1,228 @@
+# ITOM 6203 — Practice Final Exam
+## Operations Management: Lean Operations, Process Analysis & Supply Chain
+
+---
+
+# Part 1: Multiple Choice and True/False (20 questions, 1 point each)
+
+**1. (T/F)** In a process with no inventory buildup, throughput is always equal to the capacity of the slowest (bottleneck) resource, regardless of demand level.
+
+**2. (T/F)** Reducing the transfer batch size in a process decreases the average flow time, because units no longer have to wait for the entire batch to be completed before moving to the next stage.
+
+**3. (T/F)** Switching a process from a push system to a pull system increases the process capacity, because work is now released only when needed.
+
+**4. (T/F)** Kanban is primarily a tool used to reduce work-in-process (WIP) inventory in a process.
+
+**5. (T/F)** A public transit system (such as a city's rail system) that runs trains on a fixed schedule regardless of how many passengers are waiting is an example of a pull system.
+
+**6. (T/F)** According to Little's Law (I = R × T), if a manager wants to reduce average inventory (I) while holding flow time (T) constant, the only option is to reduce demand.
+
+**7. (T/F)** Cutting setup time and increasing batch size can never increase the capacity of a batch process.
+
+**8. In the Kristen's Cookie Company case, the primary bottleneck resource in the basic process (one student baking) is:**
+(a) The mixing bowl
+(b) The oven
+(c) The washing/cleaning step
+(d) The packaging step
+
+**9. Which of the following is one of the eight wastes (muda) identified in lean operations?**
+(a) Overproduction
+(b) Customer satisfaction
+(c) Increased inventory turns
+(d) Process variability reduction
+
+**10. In standard process flow diagramming conventions used in this course, a triangle (apex-down) represents:**
+(a) A decision point
+(b) An information flow
+(c) A buffer or inventory/WIP storage point
+(d) A quality inspection step
+
+**11. In process flow diagrams, a dashed arrow typically represents:**
+(a) Physical flow of materials
+(b) Flow of information
+(c) A non-value-added activity
+(d) A bottleneck constraint
+
+**12. Heijunka refers to:**
+(a) The practice of stopping a production line whenever a defect is detected
+(b) Leveling production by producing a mix of products in smaller batches more frequently
+(c) A method for calculating Economic Value Added (EVA)
+(d) A visual signal used to trigger replenishment of materials
+
+**13. The "Herbie" metaphor from *The Goal* is most directly used in this course to illustrate:**
+(a) The importance of cross-training all workers equally
+(b) That the pace of the entire process is governed by its bottleneck resource
+(c) The benefits of increasing batch sizes
+(d) The need to eliminate all buffers immediately
+
+**14. If a company reduces work-in-process (WIP) inventory between stages drastically and immediately (e.g., from 500 units to 5 units) without addressing sources of variability, the most likely short-term result is:**
+(a) Output will increase due to reduced clutter
+(b) Output will decline because there is insufficient buffer to absorb variability
+(c) Quality will improve with no effect on output
+(d) Throughput will remain completely unchanged
+
+**15. In the Virginia Mason Medical Center case, the tool used to radically redesign the physical layout of treatment rooms and offices was:**
+(a) 5S
+(b) Everyday lean
+(c) 3P
+(d) Value-stream mapping
+
+**16. The Andon cord in the Toyota Production System is primarily used to:**
+(a) Control the overall amount of WIP in the system
+(b) Implement mixed-model assembly on the same line
+(c) Allow any worker to signal and address a quality problem as soon as it is detected
+(d) Schedule maintenance on equipment
+
+**17. According to the "balanced lean transformation" model discussed in the Lean in Public Sector reading, a sustainable lean transformation requires combining the technical/operating system with:**
+(a) Only advanced automation technology
+(b) Management infrastructure and employee mindsets/capabilities
+(c) A reduction in headcount across all departments
+(d) Outsourcing of all non-core processes
+
+**18. In a newsvendor (newsboy) problem, the "critical fractile" (CR) is calculated as:**
+(a) Cu / (Co + Cu)
+(b) Co / (Co + Cu)
+(c) Cu × Co
+(d) (Co − Cu) / Cu
+
+where Cu = underage cost (cost of stocking too little) and Co = overage cost (cost of stocking too much).
+
+**19. Within a supply chain, the "bullwhip effect" refers to:**
+(a) The amplification of demand fluctuations as orders move upstream from retailers to suppliers
+(b) The smoothing of demand variability through revenue-sharing contracts
+(c) A reduction in inventory levels at every stage of a value-stream map
+(d) The process of redesigning incentive contracts between supply chain partners
+
+**20. According to the "Aligning Incentives in Supply Chains" article, incentive problems in supply chains generally arise from all of the following EXCEPT:**
+(a) Hidden actions by partner firms
+(b) Hidden information not shared across the chain
+(c) Badly designed incentive structures
+(d) Excessive cross-training of supply chain employees
+
+---
+
+# Part 2: Calculation and Essay Questions (5 questions, weighted toward final score)
+
+### Question 21 — Bottleneck / Capacity Analysis (Calculation)
+
+A small assembly process has three sequential resources, each staffed by one dedicated worker who performs only that task:
+
+| Resource | Task | Time per unit (minutes) |
+|---|---|---|
+| Worker A | Cutting | 4 |
+| Worker B | Assembly | 6 |
+| Worker C | Packaging | 5 |
+
+No inventory is allowed to build up between stages, and demand is unlimited (everything produced can be sold at a margin of $8 per unit).
+
+(a) Identify the bottleneck resource and explain how you determined it.
+(b) Calculate the theoretical flow time for one unit through the process.
+(c) Calculate the process capacity in units per hour.
+(d) Calculate the maximum hourly margin the process can generate.
+(e) Management is considering cross-training Worker A to also help Worker B with assembly, splitting the assembly workload so each takes 3 minutes of assembly time (in addition to Worker A's original cutting task of 4 minutes, for a total of 7 minutes on Worker A). What is the new bottleneck, and does this change improve or worsen process capacity? Show your work.
+
+---
+
+### Question 22 — Little's Law Application (Calculation)
+
+A hospital's outpatient clinic sees an average of 48 patients per day (assume an 8-hour operating day, so the clinic operates on a continuous basis with no breaks for this calculation). On average, there are 16 patients in the clinic at any given time (waiting, in exam rooms, or being checked out).
+
+(a) Using Little's Law (I = R × T), calculate the average flow time (T) a patient spends in the clinic, in hours and in minutes.
+(b) The clinic director wants to reduce the average flow time to 2 hours per patient without reducing the number of patients served per day (R). Using Little's Law, what average number of patients in the system (I) would be required to achieve this?
+(c) Briefly describe two specific lean interventions (referencing concepts from the lean readings — e.g., pull systems, 5S, standardized work, value-stream mapping) that the clinic could use to help achieve the reduction in part (b), and explain the mechanism by which each would reduce flow time or WIP.
+
+---
+
+### Question 23 — Newsvendor / Inventory Risk (Calculation)
+
+A retailer sells a seasonal item. Demand for the season is normally distributed with a mean (μ) of 1,000 units and a standard deviation (σ) of 250 units. The retail price is $90 per unit, and the unit cost is $40 per unit. Any unsold units at the end of the season are sold off at a clearance price of $25 per unit.
+
+(a) Calculate the underage cost (Cu) per unit and the overage cost (Co) per unit.
+(b) Calculate the critical fractile (CR).
+(c) Using the critical fractile and the standard normal distribution, determine the corresponding z-value (you may state the formula and describe how you would look it up in a standard normal table even if you do not have the table in front of you), and write the formula for the optimal order quantity Q*.
+(d) Explain in words what would happen to the optimal order quantity if the clearance price dropped to $10 per unit (i.e., overage cost increases), holding everything else constant. Does Q* increase or decrease, and why?
+
+---
+
+### Question 24 — Process Mapping and Lean Diagnosis (Essay)
+
+A mid-sized manufacturer produces custom furniture pieces. Currently, the process operates as a job shop: raw materials arrive and sit in a large central warehouse; orders are batched weekly and routed through functional departments (cutting, sanding, assembly, finishing, packaging), with large queues of work-in-process between each department. Lead time from order to delivery currently averages 6 weeks, though the total processing time across all departments is only about 8 hours of actual work content per piece.
+
+(a) Identify and describe at least four of the eight "wastes" (muda) that are likely present in this process, and explain specifically how each waste manifests in this scenario.
+
+(b) The company is considering converting from its current functional/batch layout to a U-shaped manufacturing cell dedicated to a family of similar furniture products. Explain what conditions need to be in place for a cell-based approach to make sense (referencing demand volume and predictability), and describe at least three ways a cell-based approach would help close the gap between the 6-week lead time and the 8-hour processing time.
+
+(c) Using the process mapping conventions taught in this course (rectangles for activities, triangles for buffers/WIP, solid arrows for physical flow, dashed arrows for information flow), describe — in words or with a simple sketch — what the "before" and "after" process maps would look like at a high level, and identify where the largest reduction in WIP triangles would occur.
+
+---
+
+### Question 25 — Supply Chain Incentive Alignment (Essay)
+
+The "Aligning Incentives in Supply Chains" reading describes how misaligned incentives between supply chain partners (e.g., manufacturers, distributors, retailers) can lead to problems such as excess inventory, stockouts, the bullwhip effect, and poor forecasts — and discusses the historical example of revenue-sharing contracts between movie studios and video rental retailers.
+
+(a) Explain the three root causes of incentive misalignment identified in the reading (hidden actions, hidden information, and badly designed incentives), and give a brief example of each — you may use examples from the reading or construct your own.
+
+(b) Describe how the revenue-sharing contract between movie studios and video retailers changed the incentive structure for both parties, and explain mechanically why this led to higher stocking levels, fewer stockouts, and higher profits for both sides.
+
+(c) A manufacturer and a retailer in a different supply chain are experiencing a severe bullwhip effect: the retailer's order quantities to the manufacturer fluctuate far more than actual end-consumer demand. Using concepts from the reading (incentive audits, information sharing, contract redesign) and from the lean/JIT material (e.g., reducing batch sizes, improving visibility of true demand), propose a concrete two-part plan the manufacturer could pursue to reduce the bullwhip effect, and explain the mechanism by which each part of your plan would help.
+
+---
+
+## Answer Key — Part 1 (Multiple Choice / True-False)
+
+1. **True** — At steady state with no inventory buildup, throughput cannot exceed the bottleneck's capacity; if demand is high enough, throughput equals bottleneck capacity.
+2. **True** — Smaller transfer batches let the first unit move on sooner, reducing average flow time (per the "cutting transfer batch size" principle).
+3. **False (Does Not Change)** — Process capacity depends on the bottleneck resource pool and unit load, neither of which changes when moving from push to pull. You still produce at the rate of your bottleneck.
+4. **True**
+5. **False** — A fixed schedule independent of actual demand is a **push** system example, not pull.
+6. **False** — By I = R × T, I can also be reduced by reducing T (flow time) while holding R constant; reducing demand is not the only lever.
+7. **False** — Reducing setup time can allow more frequent changeovers without losing capacity, and depending on the situation, increasing batch size (when setup time is significant relative to processing time) can increase effective capacity by reducing the proportion of time spent on setups.
+8. **(b) The oven** — the oven is the classic bottleneck in Kristen's Cookie Company.
+9. **(a) Overproduction** — one of the eight wastes (muda).
+10. **(c) A buffer or inventory/WIP storage point** — triangles (apex-down) represent buffers per course convention.
+11. **(b) Flow of information** — dashed arrows represent information flow; solid arrows represent physical flow.
+12. **(b)** — Heijunka = level production / producing a mix of products in smaller, more frequent batches.
+13. **(b)** — Herbie represents the bottleneck; the pace of the whole line/process is set by the slowest resource.
+14. **(b)** — Drastically cutting buffers without addressing variability causes output to decline in the short term (per the river analogy / JIT lessons).
+15. **(c) 3P** — used for radical redesign of space/layout at Virginia Mason.
+16. **(c)** — Andon cord lets workers flag and address quality issues immediately.
+17. **(b)** — The balanced model combines the technical/operating system with management infrastructure and mindsets/capabilities.
+18. **(a) Cu / (Co + Cu)**
+19. **(a)** — Bullwhip effect = amplified demand fluctuations moving upstream.
+20. **(d)** — Excessive cross-training is not cited as a cause of incentive misalignment; the three causes are hidden actions, hidden information, and badly designed incentives.
+
+---
+
+## Answer Key / Solution Guidance — Part 2
+
+**Question 21**
+- (a) Bottleneck = Worker B (Assembly, 6 min/unit) — it has the longest unit time, so it constrains the rate of the whole process.
+- (b) Theoretical flow time = 4 + 6 + 5 = **15 minutes** per unit.
+- (c) Process capacity = 1 unit / 6 minutes = **10 units/hour** (60/6).
+- (d) Max hourly margin = 10 units/hr × $8 = **$80/hour**.
+- (e) New times: Worker A = 7 min (4 cutting + 3 assembly help), Worker B = 3 min (assembly remaining), Worker C = 5 min. New bottleneck = Worker A at 7 min/unit → capacity = 60/7 ≈ **8.57 units/hour**. This is **worse** than the original 10 units/hour — the change shifted the bottleneck to Worker A and increased the bottleneck time from 6 to 7 minutes, reducing capacity. (Students should recognize that simply moving workload without reducing the maximum unit load on any single resource does not help, and can hurt, if it creates a new, larger bottleneck.)
+
+**Question 22**
+- (a) R = 48 patients/day = 6 patients/hour (48/8). I = R × T → T = I / R = 16 / 6 = **2.67 hours ≈ 160 minutes**.
+- (b) T = 2 hours, R = 6 patients/hour → I = R × T = 6 × 2 = **12 patients** in the system on average.
+- (c) Example interventions: (1) **Pull system / appointment-based scheduling** — patients are only "released" into the system when a resource is ready, reducing queuing/WIP (I) directly; (2) **5S and standardized work in exam rooms** — reduces setup/search time per step, shortening processing time and thus T; (3) **Value-stream mapping** to identify and eliminate non-value-added waiting steps (e.g., redundant check-ins), directly reducing T. Any two with correct mechanism explanation should receive credit.
+
+**Question 23**
+- (a) Cu (underage cost) = price − cost = $90 − $40 = **$50/unit**. Co (overage cost) = cost − salvage = $40 − $25 = **$15/unit**.
+- (b) CR = Cu / (Co + Cu) = 50 / (15 + 50) = 50/65 ≈ **0.769**.
+- (c) Find z such that Φ(z) = 0.769 (look up in standard normal table, z ≈ 0.74). Then **Q\* = μ + z·σ** = 1,000 + 0.74 × 250 ≈ **1,185 units**.
+- (d) If clearance price drops to $10, Co = $40 − $10 = $30, so CR = 50/(30+50) = 50/80 = 0.625, which is **lower** than 0.769. A lower CR corresponds to a smaller z, so **Q\* decreases**. Intuitively, when overstocking becomes more costly (lower salvage value), the retailer should order less to reduce the risk/cost of unsold inventory.
+
+**Question 24** (Essay — sample points graders should look for)
+- (a) Likely wastes: **Overproduction** (batching weekly creates large WIP ahead of demand), **Inventory/WIP** (large queues between departments and central warehouse), **Waiting** (pieces sit idle between department transfers), **Transportation** (moving WIP between functional departments), **Motion**, **Defects** (rework caught late due to batch processing), **Over-processing**, **Unused employee creativity**. Students should pick four and tie each explicitly to the scenario.
+- (b) Cell-based production makes sense when there is sufficient **volume and predictability** of demand for a product family to justify dedicating resources. Benefits: enables **pull production** (reduces overproduction/WIP), **co-locates resources** (reduces transfer batch size and transportation/waiting), and **reduces changeover times** allowing smaller batches and faster flow — closing the gap between the 6-week lead time (dominated by queue/wait time) and the 8-hour actual work content.
+- (c) "Before" map: many rectangles (department activities) separated by large triangles (WIP buffers) connected by solid arrows, with weekly batch information flow shown as dashed arrows from a central scheduling function. "After" map: rectangles arranged in a U-shaped cell with minimal/small triangles between steps (ideally single-piece or small-batch flow), and a pull-based dashed-arrow signal (e.g., kanban) triggering replenishment. The largest WIP reduction occurs in the **inter-departmental buffers** that previously held batches awaiting the next functional step.
+
+**Question 25** (Essay — sample points graders should look for)
+- (a) **Hidden actions** — one party can't observe the effort/behavior of another (e.g., a retailer's sales effort for a manufacturer's product is unobservable). **Hidden information** — data not shared across the chain (e.g., a distributor's actual sell-through to retailers isn't visible to the manufacturer, as in the Campbell Soup example). **Badly designed incentives** — contract terms that reward behavior not aligned with overall chain profit (e.g., selling videotapes outright at $60 encouraged studios to push volume while retailers wanted fewer, more-rented copies).
+- (b) Under revenue sharing, studios lowered the upfront tape price (~$3) and took a share (~50%) of rental revenue. This **aligned both parties' incentives toward maximizing rentals**: studios no longer needed to sell many tapes upfront to recoup costs, so retailers could affordably stock far more copies, directly reducing stockouts; both parties shared in the upside of increased rental volume, increasing total profits for both — a classic case of "growing the pie" through aligned incentives rather than fighting over a fixed pie.
+- (c) Sample two-part plan: **(1) Information sharing** — implement systems (e.g., shared POS/demand data, vendor-managed inventory) so the manufacturer sees true end-consumer demand rather than the retailer's distorted order pattern, directly addressing the hidden-information root cause and dampening the bullwhip effect. **(2) Reduce order batch sizes / more frequent ordering** — work with the retailer to place smaller, more frequent orders (potentially supported by reduced setup/changeover times on the manufacturer's side, a lean/JIT principle), which smooths order variability and reduces amplification as orders move upstream. Credit should also be given for proposing an **incentive audit** or **contract redesign** (e.g., revenue sharing, volume-based rebates tied to actual sell-through) as an alternative or complementary step.
+
+---
+
+*Good luck on your final! Focus extra review time on: Little's Law applications, bottleneck/capacity tables, newsvendor critical fractile calculations, and the eight wastes / balanced lean model.*
